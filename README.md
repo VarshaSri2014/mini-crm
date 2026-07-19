@@ -11,9 +11,8 @@ A simple CRM application built using React.js to manage client leads generated f
 - Update lead status
 - Manage notes and follow-ups
 - Store lead data using Local Storage
-- Responsive user interface
 
-## Lead Information
+## Lead Details
 
 Each lead contains:
 
@@ -38,11 +37,33 @@ Each lead contains:
 
 ## CRUD Operations
 
-The application supports:
-
 - Create - Add new leads
-- Read - View lead details
-- Update - Modify lead information
+- Read - View leads
+- Update - Edit lead information
 - Delete - Remove leads
 
+## How to Run
+
+Install dependencies:
+
+npm install
+Run the application:
+
+npm run dev
 ## Project Structure
+src
+├── components
+│ ├── LeadForm.jsx
+│ ├── LeadList.jsx
+│ └── Navbar.jsx
+│
+├── pages
+│ ├── Dashboard.jsx
+│ ├── Login.jsx
+│ └── Signup.jsx
+│
+└── styles
+
+## Author
+
+Varsha Sri
