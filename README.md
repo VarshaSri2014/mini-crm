@@ -48,3 +48,7 @@ The application supports:
 ## How to Run
 
 Install dependencies:
+
+```bash
+npm install
+npm run dev
