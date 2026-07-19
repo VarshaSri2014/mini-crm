@@ -1,16 +1,48 @@
-# React + Vite
+# Mini CRM - Lead Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple CRM application built using React.js to manage client leads generated from website contact forms.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Add new leads
+- View all leads
+- Edit lead details
+- Delete leads
+- Update lead status
+- Manage notes and follow-ups
+- Store lead data using Local Storage
+- Responsive user interface
 
-## React Compiler
+## Lead Information
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Each lead contains:
 
-## Expanding the ESLint configuration
+- Name
+- Email
+- Source
+- Status
+- Notes
+- Follow-up details
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+### Frontend
+- React.js
+- JavaScript
+- HTML
+- CSS
+
+### Tools
+- Vite
+- Git & GitHub
+
+## CRUD Operations
+
+The application supports:
+
+- Create - Add new leads
+- Read - View lead details
+- Update - Modify lead information
+- Delete - Remove leads
+
+## Project Structure
